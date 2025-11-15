@@ -8,5 +8,6 @@ jobs:
   run-script:
      runs-on: ubuntu-latest
 
-       steps:
-         -name: Print Message
+     steps:
+        - name: Print Message
+          run: echo "Schedule workflow executed"
